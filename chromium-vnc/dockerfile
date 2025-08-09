@@ -1,0 +1,15 @@
+FROM dorowu/ubuntu-desktop-lxde-vnc:focal
+
+USER root
+
+# Install Chromium browser
+RUN apt-get update && \
+    apt-get install -y chromium-browser && \
+    apt-get clean && rm -rf /var/lib/apt/lists/*
+
+
+# Set default user to avoid permission issues
+USER 1000
+
+# Expose the noVNC port
+EXPOSE 80

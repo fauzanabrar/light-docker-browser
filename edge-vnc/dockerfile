@@ -13,12 +13,6 @@ RUN apt-get update && \
     rm -f microsoft.gpg && \
     apt-get clean && rm -rf /var/lib/apt/lists/*
 
-# Install Chromium browser
-# RUN apt-get update && \
-#     apt-get install -y chromium-browser && \
-#     apt-get clean && rm -rf /var/lib/apt/lists/*
-
-
 # Set default user to avoid permission issues
 USER 1000
 
